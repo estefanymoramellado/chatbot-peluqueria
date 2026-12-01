@@ -30,6 +30,7 @@ def responder(pregunta_cliente: str) -> str:
     y responde usando esa info.
     """
     servicios_encontrados = buscar_servicios(pregunta_cliente)
+    print("DEBUG - Servicios encontrados:", servicios_encontrados)  # temporal
 
     if servicios_encontrados:
         contexto = "Servicios relevantes encontrados:\n"
